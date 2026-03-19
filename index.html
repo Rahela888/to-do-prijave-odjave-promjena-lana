@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRIJAVA/PROMJENA/ODJAVA</title>
+  <!-- Google Fonts: Merienda One -->
+  <link href="https://fonts.googleapis.com/css2?family=Merienda+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Stranica 1: Početna sa gumbima -->
+  <div id="stranica1">
+    <!-- Gornje cvijeće -->
+    <img src="gornjecvijece.png" alt="Gornje cvijeće" class="cvijetce-gornje">
+
+    <!-- Glavni gumbi -->
+    <div class="glavni-gumbi">
+      <button class="gumb" data-page="prijava">PRIJAVA</button>
+      <button class="gumb" data-page="odjava">ODJAVA</button>
+      <button class="gumb" data-page="promjena">PROMJENA</button>
+    </div>
+
+    <!-- IKAR gumb -->
+    <button id="ikar-gumb" data-page="ikar">IKAR</button>
+
+    <!-- Donje cvijeće -->
+    <img src="donjecvijece.png" alt="Donje cvijeće" class="cvijetce-donje">
+  </div>
+
+  <!-- Stranica PRIJAVA - KOMPLETNA -->
+  <div id="prijava" class="stranica">
+    <div class="prijava-container">
+      <!-- Naslov -->
+      <h1 class="prijava-naslov">PRIJAVA</h1>
+      
+      <!-- Input box za firmu -->
+      <div class="input-box">
+        <input type="text" id="firma-input" placeholder="Napiši za koju firmu radiš prijavu...">
+      </div>
+      
+      <!-- Checklist zelena kutija -->
+      <div class="checklist-box">
+        <ul class="checklist">
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Ugovor</span>
+            </label>
+          </li>
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Ugovor o najmu</span>
+            </label>
+          </li>
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Osobna</span>
+            </label>
+          </li>
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Iban-Banka</span>
+            </label>
+          </li>
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Dodati dokumente u MiniMax</span>
+            </label>
+          </li>
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Dodati osobu i dokumente u PUBLIC</span>
+            </label>
+          </li>
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Dodati u tablicu PLAĆE</span>
+            </label>
+          </li>
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Porezna kartica</span>
+            </label>
+          </li>
+          <li>
+            <label class="checkbox-item">
+              <input type="checkbox">
+              <img src="prazna.png" alt="Checkbox" class="checkbox-img" data-checked="false">
+              <span>Poslan mail sa M1P</span>
+            </label>
+          </li>
+        </ul>
+
+
+
+      </div>
+      
+      <!-- Nazad gumb -->
+      <button class="nazad" data-back="true">Nazad</button>
+       <!-- gornje cvijeće -->
+    <img src="drugogornje.png" alt="gornjedva cvijeće" class="cvijetce-gornjedva">
+  </div>
+   <!-- donje cvijeće -->
+    <img src="drugodonje.png" alt="donjedva cvijeće" class="cvijetce-donjedva">
+  </div>
+    </div>
+  </div>
+
+  <!-- Ostale stranice -->
+  <div id="odjava" class="stranica">
+    <h1>Odjave radnika</h1>
+    <button class="nazad" data-back="true">Nazad</button>
+  </div>
+  <div id="promjena" class="stranica">
+    <h1>Promjene radnika</h1>
+    <button class="nazad" data-back="true">Nazad</button>
+  </div>
+  <div id="ikar" class="stranica">
+    <h1>IKAR Dashboard</h1>
+    <button class="nazad" data-back="true">Nazad</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
